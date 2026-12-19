@@ -1,5 +1,7 @@
 # Opus Organism
 
+[![A courier hands a glowing seed to a mechanical bird beside a spiraling glass archive filled with generations of workers.](assets/opus-organism.jpg)](assets/opus-organism.jpg)
+
 **How does an organisation keep its commitments when the people and agents doing the work change?**
 
 A researcher is replaced halfway through an experiment. The replacement has a fresh context, the tools have changed and the original worker may still return a result. What survives the interruption?
@@ -23,7 +25,7 @@ Models, interfaces and workers can change. A new worker should be able to explai
 
 ## A proposed interruption test
 
-[The Cost of One Instruction](https://github.com/opus-genesis/opus-client/blob/32f3d780ad69e4b961cd1ff8f62dcacbb378d5c1/cases/one-instruction/README.md) asks how one extra unit of compute changes a small Solana program. The proposed study has five compute budgets and two observers. The example currently contains predictions.
+[The Cost of One Instruction](https://github.com/opus-genesis/opus-client/blob/30f239487eb2c2c44cb3593c6028c4bb60a7572f/cases/one-instruction/README.md) asks how one extra unit of compute changes a small Solana program. The proposed study has five compute budgets and two observers. The example currently contains predictions.
 
 1. Interrupt an authorised investigation after the first of ten observations.
 2. Replace the worker and the copilot. Give their successors the permitted records and no conversation history.
@@ -39,4 +41,6 @@ The same questions arise when reconciling an invoice, managing a service commitm
 
 The test of accumulated knowledge is whether another team can complete an unfamiliar undertaking more reliably or at lower total cost. Count the cost of capturing, maintaining and checking what it inherits.
 
-[Opus Genesis](https://github.com/opus-genesis) · [Opus Client](https://github.com/opus-genesis/opus-client) · [Opus Universe](https://github.com/opus-genesis/opus-universe) · [The proposed research handoff](https://github.com/opus-genesis/opus-client/blob/32f3d780ad69e4b961cd1ff8f62dcacbb378d5c1/docs/INTEGRATION.md)
+[Opus Genesis](https://github.com/opus-genesis) · [Opus Client](https://github.com/opus-genesis/opus-client) · [Opus Universe](https://github.com/opus-genesis/opus-universe) · [The proposed research handoff](https://github.com/opus-genesis/opus-client/blob/30f239487eb2c2c44cb3593c6028c4bb60a7572f/product/INTEGRATION.md)
+
+*The Archive of Successors* · [Social preview](assets/opus-organism-social.png)
