@@ -1,6 +1,6 @@
 # Opus Organism
 
-[![A courier hands a glowing seed to a mechanical bird beside a spiraling glass archive filled with generations of workers.](assets/opus-organism.jpg)](assets/opus-organism.jpg)
+[![Opus Organism. Two keepers pass a record through a spiral archive. An older record follows a separate path beside one empty position.](assets/opus-organism.jpg)](assets/opus-organism.jpg)
 
 **How does an organisation keep its commitments when the people and agents doing the work change?**
 
@@ -25,13 +25,15 @@ Models, interfaces and workers can change. A new worker should be able to explai
 
 ## A proposed interruption test
 
-[The Cost of One Instruction](https://github.com/opus-genesis/opus-client/blob/30f239487eb2c2c44cb3593c6028c4bb60a7572f/cases/one-instruction/README.md) asks how one extra unit of compute changes a small Solana program. The proposed study has five compute budgets and two observers. The example currently contains predictions.
+[The Cost of One Instruction](https://github.com/opus-genesis/opus-client/blob/main/cases/one-instruction/README.md) asks how one extra unit of compute changes a small Solana program. The proposed study has five compute budgets and two observers. The example currently contains predictions.
 
 1. Interrupt an authorised investigation after the first of ten observations.
 2. Replace the worker and the copilot. Give their successors the permitted records and no conversation history.
 3. Ask them to validate the first observation, identify what remains and check their current authority.
 4. Deliver a late reply from the original worker. Retain its provenance without allowing it to override the replacement or count twice.
 5. Interrupt again before independent review. The next copilot must still know the verdict is missing.
+
+In the banner, nine records illuminate the arch. The open seat is the missing three-unit observation for the replacement Rattle executable. The older record still exists on a separate strand. Even importing it twice should leave the new experiment at nine of ten. [Read the replacement control](https://github.com/opus-genesis/opus-client/blob/main/product/INTEGRATION.md#replacement-control).
 
 A technically sound submission and the decision to act on it are separate events. Opus Client owns the technical question. Organism should preserve the mandate, assignment, history and decision. Each project should remain useful without the other.
 
@@ -41,6 +43,6 @@ The same questions arise when reconciling an invoice, managing a service commitm
 
 The test of accumulated knowledge is whether another team can complete an unfamiliar undertaking more reliably or at lower total cost. Count the cost of capturing, maintaining and checking what it inherits.
 
-[Opus Genesis](https://github.com/opus-genesis) · [Opus Client](https://github.com/opus-genesis/opus-client) · [Opus Universe](https://github.com/opus-genesis/opus-universe) · [The proposed research handoff](https://github.com/opus-genesis/opus-client/blob/30f239487eb2c2c44cb3593c6028c4bb60a7572f/product/INTEGRATION.md)
+[Opus Genesis](https://github.com/opus-genesis) · [Opus Client](https://github.com/opus-genesis/opus-client) · [Opus Universe](https://github.com/opus-genesis/opus-universe) · [The proposed research handoff](https://github.com/opus-genesis/opus-client/blob/main/product/INTEGRATION.md)
 
-*The Archive of Successors* · [Social preview](assets/opus-organism-social.png)
+*The Succession* · Code artwork by Opus Genesis · [Social preview](assets/opus-organism-social.png)
